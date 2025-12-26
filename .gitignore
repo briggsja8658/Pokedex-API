@@ -1,0 +1,23 @@
+# Environment
+gvars.env
+.env
+.env.*
+
+# Logs
+*.log
+
+# Go
+bin/
+build/
+dist/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+__debug_bin*
+
+# Editor
+.vscode/
+.DS_Store
